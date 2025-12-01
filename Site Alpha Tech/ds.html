@@ -1,0 +1,183 @@
+<!DOCTYPE html><!--Responsável por não dar erros no código, especialmente erros de acentuação--> 
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"><!--Serve para o site funcionar nos dispositivos móveis, com a tela se adaptando a escala.-->
+    <meta http-equiv="X-UA-compatible"content="IE-edge"><!--Necessário para o site ser atualizado no tipo de navegador que o usuário estiver usando-->
+    <meta name="keywords"content="empresa, escola, desenvolvimento de sistemas, inovação"><!--As palavras chaves são utilizadas para o navegador entender as palavras principais-->
+    <meta name="discription"content="instituição alpha tech"><!--As descrições são utilizadas para o navegador entender o objetivo do site-->
+    <meta name="author"content="Jessyca, Aghata, João Gabriel, Larissa W, Emanoella e Filipe"><!--A tag "meta name author" consiste em mostrar ao navegador o nome dos programadores do site-->
+    <title>Instituição Alpha Tech</title>><!---Define o título do site--> 
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="header"
+    <div class="logo-container">
+    <img src="Nossa logo original nova.jpeg" 
+    alt="Alpha Tech logo" class="logo"
+    </div>
+
+    <nav class="menu">
+    <a href="Sobre nós.html"
+    class="menu-item">Sobre nós</a><a href="Sobre nós.html" class="botao" ></a>
+    <a href="Inovações e eventos.html"
+    class="menu-item">Eventos e Inovações</a><hr href="Inovações e eventos.html" class="botao"> 
+    </a>
+    <a href="Nosso contato.html"
+    class="menu-item">Nosso contato</a></a> <a href="Nosso contato.html" class="botao"> 
+    </nav>
+    </header>
+
+    <main class="content-section"
+    <div class="image-container">
+    <img src="nossa equipe.jpeg" alt="Foto da Equipe next code numa escadaria" class="main-image"><!-- Responsável por botar uma imagem-->
+    </div>
+    </main>
+
+    <footer class="footer"
+    <p class="quote">
+    O mundo não perdoa quem tentar alçar voos maiores. Mas nós somos o refúgio e desafio para estes de convicção forte e voraz sede de conhecimento. Neste mundo confuso e que corta os potenciais das grandes pessoas pela perdição, nós damos a direção para os caminhos que procuram, mas não as respostas, porque elas, há o indivíduo de procurar as suas próprias. 
+    <br>
+    <strong>- Equipe Next Code</strong><!--Serv para destacar textos-->
+    </p>
+    </footer>
+
+</body>
+
+<style> 
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.6;
+    background-color: #f4f4f4; /* Fundo claro para a página */
+}
+
+.header {
+    background-color: #A67C00; /* Define a cor do cabeçalh*/
+    color: white;
+    padding: 15px 5%;
+    display: flex; /* Flexbox para alinhar logo e menu */
+    align-items: center;
+    justify-content: space-between;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.logo-container {
+    display: flex;
+    align-items: center;
+}
+
+.logo {
+    width: 60px; /* Define a largura da logo */
+    height: 60px; 
+    border-radius: 50%; /* Se a logo for redonda, fica legal */
+    margin-right: 15px;
+}
+
+/* Estilo para a logo caso seja só texto, mas usando a imagem na estrutura */
+.logo-container h2 {
+    font-size: 1.5em;
+    font-weight: bold;
+    color: #FFD700; /* Dourado */
+}
+
+.menu {
+    display: flex;
+    gap: 30px; /* Espaçamento entre os itens do menu */
+}
+
+.menu-item {
+    text-decoration: none;
+    color: white;
+    font-weight: 600;
+    padding: 8px 15px;
+    border: 2px solid transparent;
+    transition: all 0.3s ease;
+}
+
+.menu-item:hover {
+    color: #FFD700; /* Dourado no hover */
+    border-color: #FFD700;
+    border-radius: 5px;
+}
+
+/* --- Seção de Conteúdo (Main) --- */
+.content-section {
+    padding: 40px 5%;
+    display: flex;
+    justify-content: center; /* Centraliza a imagem horizontalmente */
+    min-height: calc(100vh - 200px); /* Garante que o footer fique no final da tela em conteúdo pequeno */
+}
+
+.image-container {
+    width: 100%;
+    max-width: 900px; /* Responsável pela largura máxima para a seção de imagem */
+    border: 5px solid #A67C00; /* Borda elegante como na imagem original */
+    padding: 10px;
+    background-color: white;
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+}
+
+.main-image {
+    width: 100%; 
+    height: auto;
+    display: block;
+}
+
+/* --- Rodapé (Footer) --- */
+.footer {
+    background-color: #333; /* Fundo escuro */
+    color: #ccc;
+    padding: 30px 5%;
+    text-align: center;
+}
+
+.quote {
+    max-width: 800px;
+    margin: 0 auto;
+    font-style: italic;
+    font-size: 0.95em;
+    color: #eee;
+}
+
+.quote strong {
+    display: block;
+    margin-top: 10px;
+    font-style: normal;
+    font-size: 1.1em;
+    color: #FFD700; /* Dourado para destacar a autoria */
+}
+
+/* Responsividade (Ajuste para telas menores) */
+@media (max-width: 768px) {
+    .header {
+        flex-direction: column;
+        text-align: center;
+        padding: 15px 10px;
+    }
+
+    .menu {
+        margin-top: 15px;
+        gap: 15px;
+    }
+    
+    .logo-container {
+        justify-content: center;
+    }
+}
+
+</style>
+
+</html>
+
+
+
+
+
+
